@@ -1,0 +1,10 @@
+_G.DragonConfigurations = {
+  Moveset = "Y0",-- Y0 or DE or Classic
+  MorphMod = true, -- true or false
+  VoiceMod = true, -- true or false
+  CustomMorphSkin = false,-- true or false
+  Experiments = true, -- true or false
+  FeelTheHeat = true, -- true or false
+  AuraSyncAddOn = true
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ducksy9340/R2FModding/main/Dragon%20style.lua"))();
